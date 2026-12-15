@@ -1,0 +1,6 @@
+{
+  "name": "Auto Page Refresher Extension",
+  "description": "A Chrome extension to auto-refresh pages at custom intervals with a dashboard to manage active tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
